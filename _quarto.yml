@@ -1,0 +1,29 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - chapters/01/en.qmd
+    - chapters/01/zh.qmd
+
+website:
+  title: ParticleToPlasma
+  site-url: https://de-cristo.github.io/particle-to-plasma/
+  navbar:
+    left:
+      - text: Home
+        href: index.qmd
+    right:
+      - text: Chapter 1 (EN)
+        href: chapters/01/en.qmd
+      - text: 第一章（中文）
+        href: chapters/01/zh.qmd
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    html-math-method: mathml
+execute:
+  enabled: false

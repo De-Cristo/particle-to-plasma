@@ -1,0 +1,9 @@
+---
+title: "在地球上实现聚变，究竟需要什么条件？"
+description: "从一次聚变反应出发，理解温度、密度、能量约束与自加热。"
+lang: zh-Hans
+---
+
+[Read in English](en.html) · [在 GitHub 编辑中文版](https://github.com/De-Cristo/particle-to-plasma/edit/master/chapters/01/zh.md)
+
+{{< include zh.md >}}

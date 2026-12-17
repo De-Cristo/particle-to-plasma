@@ -1,0 +1,14 @@
+---
+title: ParticleToPlasma
+description: A bilingual field guide to fusion for STEM readers.
+toc: false
+---
+
+A bilingual field guide to fusion for STEM readers. Start from the physics, distinguish measurements from models, and ask what has to work together in a real system. As the series develops, we'll look at where machine learning helps and what evidence shows it did.
+
+写给理工科读者的双语聚变笔记。从物理基础出发，区分测量与模型，再看各个子系统怎样在同一工况下协同运行。后续也会讨论机器学习能解决什么问题，以及如何验证它真的有用。
+
+## Chapter 1 · 第一章
+
+- [What does it take to make fusion happen on Earth?](chapters/01/en.qmd)
+- [在地球上实现聚变，究竟需要什么条件？](chapters/01/zh.qmd)

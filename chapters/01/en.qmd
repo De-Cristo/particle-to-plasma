@@ -1,0 +1,9 @@
+---
+title: "What does it take to make fusion happen on Earth?"
+description: "Why reactions alone are not enough, and what changes when fusion starts heating the fuel."
+lang: en
+---
+
+[阅读中文版](zh.html) · [Edit English text on GitHub](https://github.com/De-Cristo/particle-to-plasma/edit/master/chapters/01/en.md)
+
+{{< include en.md >}}

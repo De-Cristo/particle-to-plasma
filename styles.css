@@ -1,0 +1,8 @@
+:root{color-scheme:light only}
+html,body{background:#fff;color:#142234}
+main.content{color:#142234;background:#fff}
+.mental-model{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0.75rem;margin:1.5rem 0}
+.mental-card{background:#f2f7fa;color:#142234;border:1px solid #bacbd6;border-radius:0.65rem;padding:0.85rem}
+.mental-card p:last-child{margin-bottom:0}
+main.content a{color:#005b85;text-decoration:underline}
+@media(max-width:640px){.mental-model{grid-template-columns:1fr}}
